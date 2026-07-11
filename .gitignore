@@ -1,0 +1,21 @@
+# Virtual Environment
+My_venv/
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Database
+nora.db
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
